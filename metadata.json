@@ -1,0 +1,7 @@
+{
+  "name": "LifeBalance - Finance & Fitness",
+  "description": "A comprehensive tracker for daily expenses, nutrition (via AI food analysis), and exercise routines with goal setting capabilities.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
